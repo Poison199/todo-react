@@ -1,0 +1,173 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial;
+  background-color: #0f172a;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app {
+  width: 280px;
+}
+
+.Header {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.add-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-section input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.add-section button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #22c55e;
+  color: white;
+  cursor: pointer;
+}
+
+.add-section button:hover {
+  opacity: 0.9;
+}
+
+.filter-section {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.filter-section button {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #334155;
+  color: white;
+  transition: 0.2s;
+}
+
+.filter-section button:hover {
+  background-color: #475569;
+}
+
+.task-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-section li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #334155;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  min-height: 32px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.task-section li:hover {
+  background-color: #475569;
+}
+
+.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+  color: #94a3b8;
+}
+
+.undone {
+  background: #22c55e;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #ef4444;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.delete-btn:hover {
+  opacity: 0.7;
+}
+
+.edit-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.edit-btn:hover {
+  opacity: 0.7;
+}
+
+.edit-input {
+  border-radius: 6px;
+  border: none;
+  outline: none;
+
+  background: transparent;
+  color: white;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+}
+
+.save-btn {
+  height: 32px;
+  padding: 0 12px;
+
+  border: none;
+  border-radius: 6px;
+  background-color: #504a75;
+  color: white;
+
+  font-size: 14px;
+
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.save-btn:hover {
+  opacity: 0.7;
+}
+
+.task-box {
+  width: 350px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+}
